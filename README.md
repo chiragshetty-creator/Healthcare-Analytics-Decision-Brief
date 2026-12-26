@@ -10,7 +10,3 @@
 - `slides.pptx` and `presentation_script.md`: three-minute talk
 - `build.py`: code
 - `data/`: fictional data
-
-**Presentation video:** add your Google Drive link here.
-
-**AI use:** this project was prepared with help from Claude AI.
